@@ -4,6 +4,7 @@
 - Latihan 1
 <img width="960" alt="1" src="https://user-images.githubusercontent.com/62325707/84584927-4f49f200-ae34-11ea-80b0-22fdc9e4b048.png">
 <img width="960" alt="2" src="https://user-images.githubusercontent.com/62325707/84584929-5244e280-ae34-11ea-960b-bc633b5b5658.png">
+
 - Latihan 2 
 <img width="960" alt="3" src="https://user-images.githubusercontent.com/62325707/84584931-56710000-ae34-11ea-8df7-b968ec94aa59.png">
 <img width="960" alt="4" src="https://user-images.githubusercontent.com/62325707/84584933-596bf080-ae34-11ea-91b5-8267e6405c02.png">
