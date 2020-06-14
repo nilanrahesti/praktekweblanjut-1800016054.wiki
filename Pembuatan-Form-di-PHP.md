@@ -17,6 +17,7 @@
 4. Kemudian langkah terakhir adalah mengakses melalui browser dengan alamat:
 - localhost/Tugas Tekweb Lanjut/index.html (untuk latihan 1)
 - localhost/Tugas Tekweb Lanjut/formmhs.html (untuk latihan 2)
+
 Sehingga menghasilkan input dan output sebagai berikut:
 
 Input Latihan 1
